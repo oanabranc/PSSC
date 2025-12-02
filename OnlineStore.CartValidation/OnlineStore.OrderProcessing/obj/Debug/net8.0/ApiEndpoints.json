@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "OnlineStore.OrderProcessing.Controllers.OrderController",
+    "Method": "ProcessOrder",
+    "RelativePath": "orders/process",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "OnlineStore.OrderProcessing.Domain.Types.UnvalidatedOrder",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

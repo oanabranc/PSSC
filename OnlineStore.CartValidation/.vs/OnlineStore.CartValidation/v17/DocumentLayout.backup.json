@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.payment\\domain\\workflows\\executepaymentworkflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|solutionrelative:onlinestore.payment\\domain\\workflows\\executepaymentworkflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.payment\\domain\\operations\\executepaymentoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|solutionrelative:onlinestore.payment\\domain\\operations\\executepaymentoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.payment\\domain\\types\\paymentmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|solutionrelative:onlinestore.payment\\domain\\types\\paymentmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.orderprocessing\\domain\\workflows\\processorderworkflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|solutionrelative:onlinestore.orderprocessing\\domain\\workflows\\processorderworkflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.orderprocessing\\domain\\operations\\processorderoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|solutionrelative:onlinestore.orderprocessing\\domain\\operations\\processorderoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.orderprocessing\\domain\\types\\ordermodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|solutionrelative:onlinestore.orderprocessing\\domain\\types\\ordermodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.cartvalidation\\domain\\workflows\\validatecartworkflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|solutionrelative:onlinestore.cartvalidation\\domain\\workflows\\validatecartworkflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.cartvalidation\\domain\\operations\\validatecartoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|solutionrelative:onlinestore.cartvalidation\\domain\\operations\\validatecartoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.cartvalidation\\domain\\types\\cartmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|solutionrelative:onlinestore.cartvalidation\\domain\\types\\cartmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.payment\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|solutionrelative:onlinestore.payment\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.payment\\infrastructure\\repositories\\paymentrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|solutionrelative:onlinestore.payment\\infrastructure\\repositories\\paymentrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.payment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|solutionrelative:onlinestore.payment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.payment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|solutionrelative:onlinestore.payment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.payment\\infrastructure\\paymentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4071AD00-694E-4AEA-A247-1D43BB60EA4A}|OnlineStore.Payment\\OnlineStore.Payment.csproj|solutionrelative:onlinestore.payment\\infrastructure\\paymentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.orderprocessing\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|solutionrelative:onlinestore.orderprocessing\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.orderprocessing\\infrastructure\\repositories\\orderrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|solutionrelative:onlinestore.orderprocessing\\infrastructure\\repositories\\orderrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.orderprocessing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|solutionrelative:onlinestore.orderprocessing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.orderprocessing\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|solutionrelative:onlinestore.orderprocessing\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.orderprocessing\\infrastructure\\orderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F17A8D-E70D-4D4D-9A6D-F9EB7DB0C286}|OnlineStore.OrderProcessing\\OnlineStore.OrderProcessing.csproj|solutionrelative:onlinestore.orderprocessing\\infrastructure\\orderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.cartvalidation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|solutionrelative:onlinestore.cartvalidation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.cartvalidation\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|solutionrelative:onlinestore.cartvalidation\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.cartvalidation\\infrastructure\\repositories\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|solutionrelative:onlinestore.cartvalidation\\infrastructure\\repositories\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.cartvalidation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|solutionrelative:onlinestore.cartvalidation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.cartvalidation\\infrastructure\\cartdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|solutionrelative:onlinestore.cartvalidation\\infrastructure\\cartdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.cartvalidation\\onlinestore.cartvalidation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D857EBF6-F91F-42BB-8CA6-72A2FD8020CA}|OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj|solutionrelative:onlinestore.cartvalidation\\onlinestore.cartvalidation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8B009D-BC2B-49D3-86CA-475EC99DD6D8}|OnlineStore.Shared\\OnlineStore.Shared.csproj|c:\\users\\oanab\\onedrive\\desktop\\tabnine\\onlinestore.cartvalidation\\onlinestore.shared\\valueobjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8B009D-BC2B-49D3-86CA-475EC99DD6D8}|OnlineStore.Shared\\OnlineStore.Shared.csproj|solutionrelative:onlinestore.shared\\valueobjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 263,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProcessOrderWorkflow.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Domain\\Workflows\\ProcessOrderWorkflow.cs",
+              "RelativeDocumentMoniker": "OnlineStore.OrderProcessing\\Domain\\Workflows\\ProcessOrderWorkflow.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Domain\\Workflows\\ProcessOrderWorkflow.cs",
+              "RelativeToolTip": "OnlineStore.OrderProcessing\\Domain\\Workflows\\ProcessOrderWorkflow.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAqwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:04:09.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentModels.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Domain\\Types\\PaymentModels.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Payment\\Domain\\Types\\PaymentModels.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Domain\\Types\\PaymentModels.cs",
+              "RelativeToolTip": "OnlineStore.Payment\\Domain\\Types\\PaymentModels.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:29:08.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExecutePaymentWorkflow.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Domain\\Workflows\\ExecutePaymentWorkflow.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Payment\\Domain\\Workflows\\ExecutePaymentWorkflow.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Domain\\Workflows\\ExecutePaymentWorkflow.cs",
+              "RelativeToolTip": "OnlineStore.Payment\\Domain\\Workflows\\ExecutePaymentWorkflow.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAqwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:32:10.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExecutePaymentOperation.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Domain\\Operations\\ExecutePaymentOperation.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Payment\\Domain\\Operations\\ExecutePaymentOperation.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Domain\\Operations\\ExecutePaymentOperation.cs",
+              "RelativeToolTip": "OnlineStore.Payment\\Domain\\Operations\\ExecutePaymentOperation.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAqwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:31:41.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderModels.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Domain\\Types\\OrderModels.cs",
+              "RelativeDocumentMoniker": "OnlineStore.OrderProcessing\\Domain\\Types\\OrderModels.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Domain\\Types\\OrderModels.cs",
+              "RelativeToolTip": "OnlineStore.OrderProcessing\\Domain\\Types\\OrderModels.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T09:50:38.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProcessOrderOperation.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Domain\\Operations\\ProcessOrderOperation.cs",
+              "RelativeDocumentMoniker": "OnlineStore.OrderProcessing\\Domain\\Operations\\ProcessOrderOperation.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Domain\\Operations\\ProcessOrderOperation.cs",
+              "RelativeToolTip": "OnlineStore.OrderProcessing\\Domain\\Operations\\ProcessOrderOperation.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:03:41.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ValidateCartWorkflow.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Domain\\Workflows\\ValidateCartWorkflow.cs",
+              "RelativeDocumentMoniker": "OnlineStore.CartValidation\\Domain\\Workflows\\ValidateCartWorkflow.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Domain\\Workflows\\ValidateCartWorkflow.cs",
+              "RelativeToolTip": "OnlineStore.CartValidation\\Domain\\Workflows\\ValidateCartWorkflow.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAqwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:45:36.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ValidateCartOperation.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Domain\\Operations\\ValidateCartOperation.cs",
+              "RelativeDocumentMoniker": "OnlineStore.CartValidation\\Domain\\Operations\\ValidateCartOperation.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Domain\\Operations\\ValidateCartOperation.cs",
+              "RelativeToolTip": "OnlineStore.CartValidation\\Domain\\Operations\\ValidateCartOperation.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAqwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:44:56.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartModels.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Domain\\Types\\CartModels.cs",
+              "RelativeDocumentMoniker": "OnlineStore.CartValidation\\Domain\\Types\\CartModels.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Domain\\Types\\CartModels.cs",
+              "RelativeToolTip": "OnlineStore.CartValidation\\Domain\\Types\\CartModels.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:12:58.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Payment\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "OnlineStore.Payment\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:32:56.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PaymentRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Infrastructure\\Repositories\\PaymentRepositories.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Payment\\Infrastructure\\Repositories\\PaymentRepositories.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Infrastructure\\Repositories\\PaymentRepositories.cs",
+              "RelativeToolTip": "OnlineStore.Payment\\Infrastructure\\Repositories\\PaymentRepositories.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAADwv0gAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:31:06.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Payment\\Program.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Program.cs",
+              "RelativeToolTip": "OnlineStore.Payment\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvzIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:30:33.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlineStore.Payment\\appsettings.json",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\appsettings.json",
+              "RelativeToolTip": "OnlineStore.Payment\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T10:30:16.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PaymentDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Infrastructure\\PaymentDbContext.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Payment\\Infrastructure\\PaymentDbContext.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Payment\\Infrastructure\\PaymentDbContext.cs",
+              "RelativeToolTip": "OnlineStore.Payment\\Infrastructure\\PaymentDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:29:41.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "OnlineStore.OrderProcessing\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "OnlineStore.OrderProcessing\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:05:07.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Infrastructure\\Repositories\\OrderRepositories.cs",
+              "RelativeDocumentMoniker": "OnlineStore.OrderProcessing\\Infrastructure\\Repositories\\OrderRepositories.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Infrastructure\\Repositories\\OrderRepositories.cs",
+              "RelativeToolTip": "OnlineStore.OrderProcessing\\Infrastructure\\Repositories\\OrderRepositories.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAADwv0cAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T10:03:09.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineStore.OrderProcessing\\Program.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Program.cs",
+              "RelativeToolTip": "OnlineStore.OrderProcessing\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAADwvzIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T09:56:51.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlineStore.OrderProcessing\\appsettings.json",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\appsettings.json",
+              "RelativeToolTip": "OnlineStore.OrderProcessing\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T09:56:33.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Infrastructure\\OrderDbContext.cs",
+              "RelativeDocumentMoniker": "OnlineStore.OrderProcessing\\Infrastructure\\OrderDbContext.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.OrderProcessing\\Infrastructure\\OrderDbContext.cs",
+              "RelativeToolTip": "OnlineStore.OrderProcessing\\Infrastructure\\OrderDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T09:55:21.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "OnlineStore.CartValidation\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Controllers\\CartController.cs",
+              "RelativeToolTip": "OnlineStore.CartValidation\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwBgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:51:33.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineStore.CartValidation\\Program.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Program.cs",
+              "RelativeToolTip": "OnlineStore.CartValidation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:30:00.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Repositories.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Infrastructure\\Repositories\\Repositories.cs",
+              "RelativeDocumentMoniker": "OnlineStore.CartValidation\\Infrastructure\\Repositories\\Repositories.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Infrastructure\\Repositories\\Repositories.cs",
+              "RelativeToolTip": "OnlineStore.CartValidation\\Infrastructure\\Repositories\\Repositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:43:55.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlineStore.CartValidation\\appsettings.json",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\appsettings.json",
+              "RelativeToolTip": "OnlineStore.CartValidation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T08:27:37.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CartDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Infrastructure\\CartDbContext.cs",
+              "RelativeDocumentMoniker": "OnlineStore.CartValidation\\Infrastructure\\CartDbContext.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\Infrastructure\\CartDbContext.cs",
+              "RelativeToolTip": "OnlineStore.CartValidation\\Infrastructure\\CartDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:27:05.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OnlineStore.CartValidation",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj",
+              "RelativeDocumentMoniker": "OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj",
+              "RelativeToolTip": "OnlineStore.CartValidation\\OnlineStore.CartValidation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T08:23:06.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ValueObjects.cs",
+              "DocumentMoniker": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Shared\\ValueObjects.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Shared\\ValueObjects.cs",
+              "ToolTip": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Shared\\ValueObjects.cs",
+              "RelativeToolTip": "OnlineStore.Shared\\ValueObjects.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:03:31.195Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

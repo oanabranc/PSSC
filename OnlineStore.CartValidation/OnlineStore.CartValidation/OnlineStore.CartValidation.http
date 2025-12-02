@@ -1,0 +1,6 @@
+@OnlineStore.CartValidation_HostAddress = http://localhost:5212
+
+GET {{OnlineStore.CartValidation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

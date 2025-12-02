@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "OnlineStore.CartValidation.Controllers.CartController",
+    "Method": "ValidateCart",
+    "RelativePath": "cart/validate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "OnlineStore.CartValidation.Domain.Types.UnvalidatedCart",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

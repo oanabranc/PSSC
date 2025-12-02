@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "OnlineStore.Payment.Controllers.PaymentController",
+    "Method": "Pay",
+    "RelativePath": "payments/pay",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "OnlineStore.Payment.Domain.Types.UnvalidatedPayment",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

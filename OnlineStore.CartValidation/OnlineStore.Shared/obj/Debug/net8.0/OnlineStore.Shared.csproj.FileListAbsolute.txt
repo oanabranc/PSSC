@@ -1,0 +1,11 @@
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\bin\Debug\net8.0\OnlineStore.Shared.deps.json
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\bin\Debug\net8.0\OnlineStore.Shared.dll
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\bin\Debug\net8.0\OnlineStore.Shared.pdb
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.AssemblyInfoInputs.cache
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.AssemblyInfo.cs
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.csproj.CoreCompileInputs.cache
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.dll
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\refint\OnlineStore.Shared.dll
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.pdb
+C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\ref\OnlineStore.Shared.dll
