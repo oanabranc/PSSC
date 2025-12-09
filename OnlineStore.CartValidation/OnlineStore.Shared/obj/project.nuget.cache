@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "LjiiY2l2nuA=",
+  "dgSpecHash": "YIUX5RBDjO8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\oanab\\OneDrive\\Desktop\\Tabnine\\OnlineStore.CartValidation\\OnlineStore.Shared\\OnlineStore.Shared.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "D:\\PSSC\\OnlineStore.CartValidation\\OnlineStore.Shared\\OnlineStore.Shared.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.21\\microsoft.netcore.app.ref.8.0.21.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.21\\microsoft.windowsdesktop.app.ref.8.0.21.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.21\\microsoft.aspnetcore.app.ref.8.0.21.nupkg.sha512"
+  ],
   "logs": []
 }

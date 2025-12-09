@@ -11,17 +11,24 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 // --- ADD EF CORE + DEPENDENCY INJECTION ---
-builder.Services.AddDbContext<CartDbContext>(options =>options.UseSqlServer(builder.Configuration.GetConnectionString("CartDb")));
+builder.Services.AddDbContext<CartDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("CartDb")));
 
 builder.Services.AddScoped<IProductRepository, ProductRepository>();
 builder.Services.AddScoped<ICartRepository, CartRepository>();
 builder.Services.AddScoped<ValidateCartOperation>();
 builder.Services.AddScoped<ValidateCartWorkflow>();
-// --- END ---
 
+// --- ADD HTTP CLIENT FOR ORDER PROCESSING ---
+builder.Services.AddHttpClient("OrderProcessing", client =>
+{
+    client.BaseAddress = new Uri("http://localhost:5214"); // portul OrderProcessing
+});
+
+// --- BUILD APP ---
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
+// PIPELINE
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
@@ -29,16 +36,15 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-
 app.UseAuthorization();
-
 app.MapControllers();
+
+// Ensure DB + Seed
 using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<CartDbContext>();
     db.Database.EnsureCreated();
 
-    // seed produse de test
     if (!db.Products.Any())
     {
         db.Products.AddRange(

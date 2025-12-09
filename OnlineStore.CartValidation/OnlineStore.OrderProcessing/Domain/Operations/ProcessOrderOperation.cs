@@ -3,49 +3,78 @@ using OnlineStore.Shared;
 
 namespace OnlineStore.OrderProcessing.Domain.Operations;
 
+// Rezultatul operației de procesare
 public abstract record OrderProcessingResult
 {
     private OrderProcessingResult() { }
 
-    public sealed record Success(ProcessedOrder Order) : OrderProcessingResult;
-    public sealed record Failure(FailedOrder Order) : OrderProcessingResult;
+    // Success conține și liniile de comandă
+    public sealed record Success(ProcessedOrder Order, List<UnvalidatedOrderLine> Lines) 
+        : OrderProcessingResult;
+
+    public sealed record Failure(FailedOrder Order) 
+        : OrderProcessingResult;
 }
 
 public class ProcessOrderOperation
 {
-    // EXAM OPERATION – decide dacă Order e valid sau nu
+    // EXAM OPERATION – decide dacă order-ul e valid
     public OrderProcessingResult Process(
         UnvalidatedOrder order,
         Money maxAllowedTotal)
     {
         var errors = new List<string>();
 
+        // Validare total
         if (order.Total <= 0)
             errors.Add("Totalul comenzii trebuie să fie > 0");
 
         if (order.Total > maxAllowedTotal.Value)
             errors.Add($"Totalul depășește limita maximă de {maxAllowedTotal.Value}");
 
+        // Validare email
         if (string.IsNullOrWhiteSpace(order.CustomerEmail) || !order.CustomerEmail.Contains("@"))
             errors.Add("Email invalid");
 
-        if (errors.Any())
+        // Validare linii
+        if (order.Lines == null || order.Lines.Count == 0)
         {
-            return new OrderProcessingResult.Failure(
-                new FailedOrder(order, errors));
+            errors.Add("Comanda nu conține linii.");
+        }
+        else
+        {
+            foreach (var l in order.Lines)
+            {
+                if (string.IsNullOrWhiteSpace(l.ProductCode))
+                    errors.Add("Cod produs lipsă.");
+
+                if (l.Quantity <= 0)
+                    errors.Add($"Cantitatea trebuie să fie > 0 pentru produsul {l.ProductCode}");
+
+                if (l.UnitPrice <= 0)
+                    errors.Add($"Prețul unitar trebuie să fie > 0 pentru produsul {l.ProductCode}");
+            }
         }
 
-        var processed = new ProcessedOrder(
-            Guid.NewGuid(),
-            order.CartId,
-            new CustomerEmail(order.CustomerEmail),
-            new Money(order.Total),
-            DateTime.UtcNow);
+        // Dacă avem erori → returnăm Failure
+        if (errors.Any())
+            return new OrderProcessingResult.Failure(
+                new FailedOrder(order, errors));
 
-        return new OrderProcessingResult.Success(processed);
+        // Construim obiectul procesat
+        var processed = new ProcessedOrder(
+            OrderId: Guid.NewGuid(),
+            CartId: order.CartId,
+            Email: new CustomerEmail(order.CustomerEmail),
+            Total: new Money(order.Total),
+            ProcessedAt: DateTime.UtcNow
+        );
+
+        // Returnăm Success + LINES
+        return new OrderProcessingResult.Success(processed, order.Lines);
     }
 
-    // METODA DE TRANSFORM – cerința de la exam
+    // METODA DE TRANSFORM (cerința examenului)
     public OrderExamState Transform(OrderProcessingResult result)
     {
         return result switch
@@ -53,12 +82,14 @@ public class ProcessOrderOperation
             OrderProcessingResult.Success s => new OrderExamState(
                 Status: "Passed",
                 Total: s.Order.Total.Value,
-                Errors: Array.Empty<string>()),
+                Errors: Array.Empty<string>()
+            ),
 
             OrderProcessingResult.Failure f => new OrderExamState(
                 Status: "Failed",
                 Total: 0m,
-                Errors: f.Order.Errors),
+                Errors: f.Order.Errors
+            ),
 
             _ => throw new InvalidOperationException()
         };

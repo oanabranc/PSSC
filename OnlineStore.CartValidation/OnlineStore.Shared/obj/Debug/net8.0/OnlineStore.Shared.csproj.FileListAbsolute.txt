@@ -9,3 +9,15 @@ C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.S
 C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\refint\OnlineStore.Shared.dll
 C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.pdb
 C:\Users\oanab\OneDrive\Desktop\Tabnine\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\ref\OnlineStore.Shared.dll
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\bin\Debug\net8.0\OnlineStore.Shared.deps.json
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\bin\Debug\net8.0\OnlineStore.Shared.dll
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\bin\Debug\net8.0\OnlineStore.Shared.pdb
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.AssemblyInfoInputs.cache
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.AssemblyInfo.cs
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.csproj.CoreCompileInputs.cache
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.sourcelink.json
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.dll
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\refint\OnlineStore.Shared.dll
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\OnlineStore.Shared.pdb
+D:\PSSC\OnlineStore.CartValidation\OnlineStore.Shared\obj\Debug\net8.0\ref\OnlineStore.Shared.dll

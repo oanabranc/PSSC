@@ -2,13 +2,22 @@
 
 namespace OnlineStore.OrderProcessing.Domain.Types;
 
-// DTO primit de la aplicația 1
+// DTO primit de la aplicația 1 (CartValidation)
 public record UnvalidatedOrder(
     Guid CartId,
     string CustomerEmail,
-    decimal Total);
+    decimal Total,
+    List<UnvalidatedOrderLine> Lines
+);
 
-// ordine procesată cu succes
+// o linie din comandă
+public record UnvalidatedOrderLine(
+    string ProductCode,
+    int Quantity,
+    decimal UnitPrice
+);
+
+// dacă ordinul este procesat cu succes
 public record ProcessedOrder(
     Guid OrderId,
     Guid CartId,
@@ -16,7 +25,7 @@ public record ProcessedOrder(
     Money Total,
     DateTime ProcessedAt);
 
-// ordine eșuată
+// dacă procesarea a eșuat
 public record FailedOrder(
     UnvalidatedOrder OriginalOrder,
     IReadOnlyList<string> Errors);
@@ -34,7 +43,7 @@ public record OrderFailedEvent(
     Guid CartId,
     IReadOnlyList<string> Errors) : OrderProcessingEvent;
 
-// STAREA DE EXAMEN (pentru cerința cu "metoda de transform")
+// Starea de examen (cerința proiectului)
 public record OrderExamState(
     string Status,                 // "Passed" / "Failed"
     decimal Total,

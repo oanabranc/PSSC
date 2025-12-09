@@ -2,6 +2,7 @@
 using OnlineStore.OrderProcessing.Infrastructure;
 using OnlineStore.OrderProcessing.Domain.Operations;
 using OnlineStore.OrderProcessing.Domain.Workflows;
+using OnlineStore.OrderProcessing.Infrastructure.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 

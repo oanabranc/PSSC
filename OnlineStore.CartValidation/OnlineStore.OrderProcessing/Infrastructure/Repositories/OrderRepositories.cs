@@ -1,40 +1,23 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using OnlineStore.OrderProcessing.Domain.Types;
-using OnlineStore.Shared;
 
 namespace OnlineStore.OrderProcessing.Infrastructure;
 
-public interface IOrderConfigRepository
-{
-    Task<Money> GetMaxAllowedTotalAsync();
-}
-
 public interface IOrderRepository
 {
-    Task<Guid> SaveProcessedAsync(ProcessedOrder order);
+    Task<Guid> SaveProcessedAsync(ProcessedOrder order, List<UnvalidatedOrderLine> lines);
     Task<Guid> SaveFailedAsync(FailedOrder order);
 }
 
-public class OrderConfigRepository : IOrderConfigRepository
-{
-    private readonly OrderDbContext _db;
-
-    public OrderConfigRepository(OrderDbContext db) => _db = db;
-
-    public async Task<Money> GetMaxAllowedTotalAsync()
-    {
-        var cfg = await _db.Config.FirstAsync();
-        return new Money(cfg.MaxAllowedTotal);
-    }
-}
 
 public class OrderRepository : IOrderRepository
 {
     private readonly OrderDbContext _db;
 
-    public OrderRepository(OrderDbContext db) => _db = db;
+    public OrderRepository(OrderDbContext db)
+        => _db = db;
 
-    public async Task<Guid> SaveProcessedAsync(ProcessedOrder order)
+    public async Task<Guid> SaveProcessedAsync(ProcessedOrder order, List<UnvalidatedOrderLine> lines)
     {
         var entity = new OrderEntity
         {
@@ -43,20 +26,26 @@ public class OrderRepository : IOrderRepository
             CustomerEmail = order.Email.Value,
             Total = order.Total.Value,
             ProcessedAt = order.ProcessedAt,
-            State = "Processed"
+            State = "Processed",
+            Lines = lines.Select(l => new OrderLineEntity
+            {
+                ProductCode = l.ProductCode,
+                Quantity = l.Quantity,
+                UnitPrice = l.UnitPrice
+            }).ToList()
         };
 
         _db.Orders.Add(entity);
         await _db.SaveChangesAsync();
+
         return entity.Id;
     }
 
     public async Task<Guid> SaveFailedAsync(FailedOrder order)
     {
-        var id = Guid.NewGuid();
         var entity = new OrderEntity
         {
-            Id = id,
+            Id = Guid.NewGuid(),
             CartId = order.OriginalOrder.CartId,
             CustomerEmail = order.OriginalOrder.CustomerEmail,
             Total = order.OriginalOrder.Total,
@@ -66,6 +55,7 @@ public class OrderRepository : IOrderRepository
 
         _db.Orders.Add(entity);
         await _db.SaveChangesAsync();
+
         return entity.Id;
     }
 }

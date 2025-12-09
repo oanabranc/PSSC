@@ -13,6 +13,7 @@ public class OrderController : ControllerBase
     public OrderController(ProcessOrderWorkflow workflow)
         => _workflow = workflow;
 
+    // Acceptă acum și liniile comenzii în body
     [HttpPost("process")]
     public async Task<IActionResult> ProcessOrder([FromBody] UnvalidatedOrder dto)
     {
@@ -20,8 +21,20 @@ public class OrderController : ControllerBase
 
         return ev switch
         {
-            OrderProcessedEvent e => Ok(new { e.OrderId, e.CartId, e.CustomerEmail, e.Total }),
-            OrderFailedEvent e => BadRequest(new { e.CartId, e.Errors }),
+            OrderProcessedEvent e => Ok(new 
+            { 
+                e.OrderId, 
+                e.CartId, 
+                e.CustomerEmail, 
+                e.Total 
+            }),
+
+            OrderFailedEvent e => BadRequest(new 
+            { 
+                e.CartId, 
+                e.Errors 
+            }),
+
             _ => StatusCode(500)
         };
     }
