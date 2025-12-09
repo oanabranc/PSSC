@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OnlineStore.CartValidation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f43502a7bc1f402a449e59000535888cf170abf4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b044861b7af7e176b3ef5532b6dcfaaa1bfa5efc")]
 [assembly: System.Reflection.AssemblyProductAttribute("OnlineStore.CartValidation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OnlineStore.CartValidation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

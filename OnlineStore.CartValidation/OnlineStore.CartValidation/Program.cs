@@ -49,7 +49,8 @@ using (var scope = app.Services.CreateScope())
     {
         db.Products.AddRange(
             new ProductEntity { ProductCode = "P1", Price = 10m },
-            new ProductEntity { ProductCode = "P2", Price = 20m }
+            new ProductEntity { ProductCode = "P2", Price = 20m },
+            new ProductEntity { ProductCode = "P3", Price = 30m }
         );
         db.SaveChanges();
     }

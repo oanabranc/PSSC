@@ -15,17 +15,19 @@ public class ProcessOrderWorkflow
     private readonly IOrderConfigRepository _configRepo;
     private readonly IOrderRepository _orderRepo;
     private readonly ProcessOrderOperation _operation;
+    private readonly IHttpClientFactory _httpClientFactory;
 
     public ProcessOrderWorkflow(
         IOrderConfigRepository configRepo,
         IOrderRepository orderRepo,
-        ProcessOrderOperation operation)
+        ProcessOrderOperation operation,
+        IHttpClientFactory httpClientFactory)
     {
         _configRepo = configRepo;
         _orderRepo = orderRepo;
         _operation = operation;
+        _httpClientFactory = httpClientFactory;
     }
-
     public async Task<OrderProcessingEvent> ExecuteAsync(UnvalidatedOrder order)
     {
         // OP1: normalizare
@@ -64,6 +66,7 @@ public class ProcessOrderWorkflow
         List<UnvalidatedOrderLine> lines)
     {
         var id = await _orderRepo.SaveProcessedAsync(order, lines);
+      
 
         return new OrderProcessedEvent(
             id,

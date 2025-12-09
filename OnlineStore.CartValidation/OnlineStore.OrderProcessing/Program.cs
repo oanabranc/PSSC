@@ -19,6 +19,14 @@ builder.Services.AddScoped<IOrderConfigRepository, OrderConfigRepository>();
 builder.Services.AddScoped<IOrderRepository, OrderRepository>();
 builder.Services.AddScoped<ProcessOrderOperation>();
 builder.Services.AddScoped<ProcessOrderWorkflow>();
+builder.Services.AddHttpClient();
+
+
+builder.Services.AddHttpClient("Payment", client =>
+{
+    client.BaseAddress = new Uri("http://localhost:5277"); 
+});
+
 
 var app = builder.Build();
 
